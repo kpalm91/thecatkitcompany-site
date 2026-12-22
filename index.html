@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Cat Kit Company</title>
-<meta name="description" content="A cat grass kit for indoor cats: planter, seeds and growing medium in one box. From The Cat Kit Company in Ontario, coming in 2027.">
+<meta name="description" content="The Cat Kit Company is a small Ontario business selling useful everyday products on Amazon.ca.">
 <meta property="og:title" content="The Cat Kit Company">
-<meta property="og:description" content="Indoor cats deserve a little wild. A cat grass kit, coming in 2027.">
+<meta property="og:description" content="The Cat Kit Company is a small Ontario business selling useful everyday products on Amazon.ca.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
@@ -75,7 +75,6 @@
   .tail { transform-box: fill-box; transform-origin: 0% 100%; animation: tail 2.6s ease-in-out infinite alternate; }
   .blink { transform-box: fill-box; transform-origin: center; animation: blink 5.4s infinite; }
   .bob { transform-box: fill-box; transform-origin: 50% 100%; animation: bob 4.8s ease-in-out infinite alternate; }
-  .chew { transform-box: fill-box; transform-origin: 0% 50%; animation: chew .9s ease-in-out infinite alternate; }
   .fly { animation: fly 22s linear infinite; }
   .flap { transform-box: fill-box; transform-origin: 100% 50%; animation: flap .28s ease-in-out infinite alternate; }
   .flap.right { transform-origin: 0% 50%; animation-name: flap-r; }
@@ -96,9 +95,6 @@
   .card div { padding: 24px 26px 28px; }
   .card h3 { margin: 0 0 8px; font-family: var(--serif); font-weight: 600; font-size: 1.45rem; color: var(--forest); }
   .card p { margin: 0; color: var(--muted); }
-  .seed-fall { animation: fall 2.8s ease-in infinite; }
-  .seed-fall.b { animation-delay: -.9s; }
-  .seed-fall.c { animation-delay: -1.8s; }
 
   .night { background: var(--forest); color: var(--cream); }
   .night h2 { color: var(--cream); }
@@ -106,30 +102,6 @@
   .split { display: grid; grid-template-columns: 1fr 1.05fr; gap: 64px; align-items: center; }
   .split svg { width: 100%; max-width: 480px; height: auto; margin: 0 auto; }
   .split p { font-size: 1.13rem; }
-  .star { animation: twinkle 2.6s ease-in-out infinite alternate; }
-  .star.b { animation-delay: -1s; }
-  .star.c { animation-delay: -1.8s; }
-
-  .grow { height: 300vh; padding: 0; background: var(--sand); }
-  .grow-sticky { position: sticky; top: 0; height: 100vh; display: flex; align-items: center; overflow: hidden; }
-  .grow-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-  .grow-grid svg { width: 100%; max-width: 520px; max-height: 76vh; margin: 0 auto; }
-  .steps { list-style: none; margin: 28px 0 0; padding: 0; }
-  .steps li { position: relative; padding: 14px 0 14px 64px; opacity: .38; transition: opacity .35s ease, transform .35s ease; }
-  .steps li.on { opacity: 1; transform: translateX(8px); }
-  .steps li::before {
-    content: attr(data-n); position: absolute; left: 0; top: 8px; font-family: var(--serif); font-style: italic;
-    font-size: 2.7rem; line-height: 1.2; color: var(--ginger);
-  }
-  .steps h3 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: 1.4rem; color: var(--forest); }
-  .steps p { margin: 0; color: var(--muted); }
-  #sprouts { transform-origin: 250px 330px; transform: scaleY(0); }
-  #peek { transform: translateY(255px); }
-  #rain { opacity: 0; transition: opacity .3s ease; }
-  #rain.on { opacity: 1; }
-  .drop { animation: drop 1.1s ease-in infinite; }
-  .drop.b { animation-delay: -.35s; }
-  .drop.c { animation-delay: -.7s; }
 
   .meadow { display: block; width: 100%; height: 210px; margin-top: -210px; position: relative; }
   .meadow-box { padding-top: 210px; background: var(--sand); }
@@ -155,13 +127,9 @@
   @keyframes tail { from { transform: rotate(-9deg); } to { transform: rotate(13deg); } }
   @keyframes blink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.08); } }
   @keyframes bob { from { transform: rotate(-1.5deg); } to { transform: rotate(2deg); } }
-  @keyframes chew { from { transform: rotate(-5deg); } to { transform: rotate(7deg); } }
   @keyframes fly { 0% { transform: translate(-120px, 420px); } 50% { transform: translate(760px, 300px); } 100% { transform: translate(1560px, 380px); } }
   @keyframes flap { from { transform: scaleX(1); } to { transform: scaleX(.35); } }
   @keyframes flap-r { from { transform: scaleX(1); } to { transform: scaleX(.35); } }
-  @keyframes fall { 0% { transform: translateY(-46px); opacity: 0; } 15% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateY(66px); opacity: 0; } }
-  @keyframes twinkle { from { opacity: .25; } to { opacity: 1; } }
-  @keyframes drop { 0% { transform: translateY(-40px); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(100px); opacity: 0; } }
 
   @media (max-width: 860px) {
     nav { padding: 16px 20px; }
@@ -177,15 +145,6 @@
     .cards, .split { grid-template-columns: 1fr; }
     .cards { gap: 18px; }
     .split { gap: 36px; }
-    .grow { padding: 0; }
-    .grow-grid { grid-template-columns: 1fr; gap: 6px; }
-    .grow-grid svg { order: 2; max-height: 36vh; }
-    .grow h2 { font-size: 1.9rem; margin-bottom: 0; }
-    .steps { margin-top: 8px; }
-    .steps li { padding: 6px 0 6px 48px; }
-    .steps li::before { font-size: 2rem; top: 2px; }
-    .steps h3 { font-size: 1.15rem; }
-    .steps p { font-size: .92rem; line-height: 1.35; }
     .meadow { height: 130px; margin-top: -130px; }
     .meadow-box { padding-top: 130px; }
   }
@@ -194,11 +153,7 @@
     *, *::before, *::after { animation: none !important; transition: none !important; }
     .js .reveal { opacity: 1; transform: none; }
     .fly { display: none; }
-    .grow { height: auto; }
-    .grow-sticky { position: static; height: auto; padding: 72px 0; }
-    .steps li { opacity: 1; }
-    #sprouts { transform: none; }
-    #peek, #ears { transform: none; }
+    #ears { transform: none; }
   }
 </style>
 </head>
@@ -223,16 +178,13 @@
           <path d="M-60 26-112 16M-60 36-114 38M60 26 112 16M60 36 114 38"/>
         </g>
       </g>
-      <g id="planter">
-        <path d="M-75 7C-75 50-60 78-40 88H40C60 78 75 50 75 7Z" fill="#9caf88"/>
-        <path d="M-75 7H75C75 13 74.7 17 74 21-30 15-60 17-74 21-74.7 17-75 13-75 7Z" fill="#86a072"/>
-        <circle cx="66" cy="75" r="6.5" fill="none" stroke="#d9c89e" stroke-width="5"/>
-        <path d="M-59 70H59C58 83 50 94 38 96H-38C-50 94-58 83-59 70Z" fill="#d9c89e"/>
-        <rect x="-60" y="68" width="120" height="6" rx="3" fill="#e6d9b5"/>
-        <rect x="-76" y="0" width="152" height="8" rx="4" fill="#9caf88"/>
-        <rect x="-76" y="0" width="152" height="3" rx="1.5" fill="#b4c4a2"/>
+      <g id="parcel">
+        <rect x="-70" y="-50" width="140" height="100" rx="8" fill="#c99a62"/>
+        <path d="M-70-50H70L58-72H-58Z" fill="#ddb47c"/>
+        <rect x="-13" y="-72" width="26" height="70" fill="#f3dfa8"/>
+        <rect x="18" y="12" width="38" height="24" rx="4" fill="#fbf6ea"/>
+        <path d="M24 20H50M24 28H42" stroke="#24402f" stroke-width="3" stroke-linecap="round"/>
       </g>
-      <clipPath id="aboveLid"><rect width="500" height="332"/></clipPath>
     </defs>
   </svg>
 
@@ -272,10 +224,14 @@
                 <ellipse cx="40" cy="-6" rx="9" ry="14"/>
               </g>
             </g>
-            <path class="chew" d="M16 46C46 62 74 54 104 26" fill="none" stroke="#5d8a4e" stroke-width="7" stroke-linecap="round"/>
-          </g>
+                      </g>
         </g>
       </g>
+      <use href="#parcel" transform="translate(1070 800) scale(2.1 1.55)"/>
+      <g fill="#d8772f"><ellipse cx="1012" cy="722" rx="27" ry="18"/><ellipse cx="1128" cy="722" rx="27" ry="18"/></g>
+      <use href="#parcel" transform="translate(860 812) scale(.95)"/>
+      <use href="#parcel" transform="translate(1310 798) scale(1.15)"/>
+      <use href="#parcel" transform="translate(1316 686) scale(.7)"/>
       <g class="wind" id="grassMid"></g>
       <g class="wind" id="grassFront"></g>
     </svg>
@@ -283,64 +239,57 @@
       <a class="brand" href="#top">The Cat Kit Company</a>
       <div class="nav-side">
         <button class="lang" id="lang" type="button" aria-label="Lire en français" lang="fr">FR</button>
-        <a class="nav-link" href="#launch" data-t="nav">Get launch news</a>
+        <a class="nav-link" href="#contact" data-t="nav">Contact us</a>
       </div>
     </nav>
     <div class="hero-copy">
-      <span class="tag" data-t="tag">Coming in 2027</span>
-      <h1 data-t="h1">Indoor cats deserve a little <em>wild.</em></h1>
-      <p class="lead" data-t="lead">Fresh green grass, grown right on your windowsill. Everything you need comes in one box.</p>
+      <span class="tag" data-t="tag">Based in Ontario, Canada</span>
+      <h1 data-t="h1">Useful things, <em>well chosen.</em></h1>
+      <p class="lead" data-t="lead">We're a small Canadian business that finds practical everyday products and sells them on Amazon.ca.</p>
       <div class="cta">
-        <a class="btn btn-main mail" data-t="notify" href="mailto:kyle@thecatkitcompany.com?subject=Tell%20me%20when%20the%20cat%20grass%20kit%20launches">Tell me when it launches</a>
-        <a class="btn btn-ghost" href="#box" data-t="boxBtn">What's in the box</a>
+        <a class="btn btn-main mail" data-t="notify" href="mailto:kyle@thecatkitcompany.com?subject=Hello%20from%20your%20website">Get in touch</a>
+        <a class="btn btn-ghost" href="#how" data-t="howBtn">How we work</a>
       </div>
     </div>
   </header>
 
   <div class="ticker" aria-hidden="true">
     <div class="ticker-row">
-      <span data-t="t1">Fresh grass</span><span data-t="t2">Grown at home</span><span data-t="t3">One box</span><span data-t="t4">Happy cats</span><span data-t="t5">Windowsill wild</span><span data-t="t1">Fresh grass</span><span data-t="t2">Grown at home</span><span data-t="t3">One box</span><span data-t="t4">Happy cats</span><span data-t="t5">Windowsill wild</span>
-      <span data-t="t1">Fresh grass</span><span data-t="t2">Grown at home</span><span data-t="t3">One box</span><span data-t="t4">Happy cats</span><span data-t="t5">Windowsill wild</span><span data-t="t1">Fresh grass</span><span data-t="t2">Grown at home</span><span data-t="t3">One box</span><span data-t="t4">Happy cats</span><span data-t="t5">Windowsill wild</span>
+      <span data-t="t1">Carefully sourced</span><span data-t="t2">Everyday useful</span><span data-t="t3">Sold on Amazon.ca</span><span data-t="t4">Ontario run</span><span data-t="t5">Cat approved</span><span data-t="t1">Carefully sourced</span><span data-t="t2">Everyday useful</span><span data-t="t3">Sold on Amazon.ca</span><span data-t="t4">Ontario run</span><span data-t="t5">Cat approved</span>
+      <span data-t="t1">Carefully sourced</span><span data-t="t2">Everyday useful</span><span data-t="t3">Sold on Amazon.ca</span><span data-t="t4">Ontario run</span><span data-t="t5">Cat approved</span><span data-t="t1">Carefully sourced</span><span data-t="t2">Everyday useful</span><span data-t="t3">Sold on Amazon.ca</span><span data-t="t4">Ontario run</span><span data-t="t5">Cat approved</span>
     </div>
   </div>
 
-  <section id="box">
+  <section id="how">
     <div class="wrap">
-      <p class="eyebrow reveal" data-t="kit">The kit</p>
-      <h2 class="reveal" data-t="kitH">All you need. Nothing to hunt down.</h2>
+      <p class="eyebrow reveal" data-t="kit">How we work</p>
+      <h2 class="reveal" data-t="kitH">Simple, from shelf to door.</h2>
       <div class="cards">
         <article class="card reveal">
           <svg viewBox="0 0 360 230" aria-hidden="true">
             <rect width="360" height="230" fill="#dfe8d6"/>
-            <circle cx="290" cy="60" r="34" fill="#f3dfa8"/>
-            <g id="cardGrass"></g>
-            <use href="#planter" transform="translate(180 112) scale(1.1)"/>
+            <use href="#parcel" transform="translate(160 140)"/>
+            <circle cx="232" cy="98" r="44" fill="#fbf6ea" fill-opacity=".55" stroke="#24402f" stroke-width="11"/>
+            <path d="M264 130 300 168" stroke="#24402f" stroke-width="18" stroke-linecap="round"/>
           </svg>
-          <div><h3 data-t="c1">The planter</h3><p data-t="c1p">Designed from scratch to sit neatly on a windowsill and look good doing it.</p></div>
+          <div><h3 data-t="c1">Find</h3><p data-t="c1p">We look for practical products that solve a small, everyday problem.</p></div>
         </article>
         <article class="card reveal">
           <svg viewBox="0 0 360 230" aria-hidden="true">
             <rect width="360" height="230" fill="#f3dfa8"/>
-            <g fill="#d8772f">
-              <ellipse class="seed-fall" cx="120" cy="90" rx="10" ry="17" transform="rotate(-18 120 90)"/>
-              <ellipse class="seed-fall b" cx="180" cy="80" rx="10" ry="17"/>
-              <ellipse class="seed-fall c" cx="240" cy="95" rx="10" ry="17" transform="rotate(20 240 95)"/>
-            </g>
-            <path d="M0 196C90 170 270 170 360 196V230H0Z" fill="#7a5a3c"/>
+            <use href="#parcel" transform="translate(170 140) scale(1.1)"/>
+            <circle cx="262" cy="72" r="38" fill="#5d8a4e"/>
+            <path d="M244 72 257 86 282 58" fill="none" stroke="#fbf6ea" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
-          <div><h3 data-t="c2">The seeds</h3><p data-t="c2p">Pre-measured and ready to sow, so there's no guessing how much to use.</p></div>
+          <div><h3 data-t="c2">Check</h3><p data-t="c2p">We order samples and look them over before we commit to stocking anything.</p></div>
         </article>
         <article class="card reveal">
           <svg viewBox="0 0 360 230" aria-hidden="true">
             <rect width="360" height="230" fill="#e4d8b8"/>
-            <path d="M40 216C60 150 110 128 180 128S300 150 320 216Z" fill="#7a5a3c"/>
-            <g fill="#5d4229"><circle cx="130" cy="176" r="7"/><circle cx="182" cy="196" r="6"/><circle cx="232" cy="170" r="7"/><circle cx="264" cy="198" r="5"/><circle cx="100" cy="202" r="5"/></g>
-            <g class="bob">
-              <path d="M180 132V70" stroke="#5d8a4e" stroke-width="8" stroke-linecap="round"/>
-              <path d="M180 92C150 92 136 76 132 50 164 50 180 66 180 92ZM180 78C206 78 220 64 224 40 196 40 180 54 180 78Z" fill="#5d8a4e"/>
-            </g>
+            <path d="M30 88H90M20 122H76M42 156H92" stroke="#d8772f" stroke-width="10" stroke-linecap="round"/>
+            <use href="#parcel" transform="translate(205 130) scale(1.1)"/>
           </svg>
-          <div><h3 data-t="c3">The growing medium</h3><p data-t="c3p">Included in the box. Just add water and let the grass do its thing.</p></div>
+          <div><h3 data-t="c3">Deliver</h3><p data-t="c3p">Our products are sold through Amazon.ca, so ordering and returns work the way you already know.</p></div>
         </article>
       </div>
     </div>
@@ -348,61 +297,18 @@
 
   <section class="night">
     <div class="wrap split">
-      <svg class="reveal" viewBox="0 0 520 520" aria-hidden="true">
-        <rect x="40" y="20" width="440" height="430" rx="26" fill="#e4d8b8"/>
-        <rect x="64" y="44" width="392" height="382" rx="12" fill="#17291f"/>
-        <circle cx="356" cy="130" r="50" fill="#f3dfa8"/><circle cx="376" cy="118" r="44" fill="#17291f"/>
-        <g fill="#f3dfa8">
-          <circle class="star" cx="120" cy="96" r="4"/><circle class="star b" cx="190" cy="150" r="3"/><circle class="star c" cx="250" cy="84" r="4"/><circle class="star b" cx="110" cy="210" r="3"/><circle class="star" cx="412" cy="226" r="4"/><circle class="star c" cx="300" cy="196" r="3"/>
-        </g>
-        <path d="M64 400C160 350 300 380 456 340V426H64Z" fill="#2f5540"/>
-        <rect x="20" y="424" width="480" height="28" rx="14" fill="#fbf6ea"/>
-        <g transform="translate(190 424)">
-          <path class="tail" d="M58-6C110 0 112 40 92 70" fill="none" stroke="#d8772f" stroke-width="20" stroke-linecap="round"/>
-          <path d="M-70 0C-84-80-50-142 0-146 50-142 84-80 70 0Z" fill="#d8772f"/>
-          <path d="M-56-180-52-226-16-198ZM56-180 52-226 16-198Z" fill="#d8772f"/>
-          <ellipse cy="-172" rx="60" ry="50" fill="#d8772f"/>
-          <path d="M-58-90H-30M-62-60H-34M-66-30H-36M58-90H30M62-60H34M66-30H36" stroke="#b85d1f" stroke-width="9" stroke-linecap="round"/>
-        </g>
-        <g id="sillGrass"></g>
-        <use href="#planter" transform="translate(372 349) scale(.78)"/>
+      <svg class="reveal" viewBox="0 0 520 480" aria-hidden="true">
+        <circle cx="260" cy="240" r="220" fill="#f3dfa8"/>
+        <g class="bob"><g transform="translate(260 218)"><use href="#face"/>
+          <g class="blink"><ellipse cx="-40" cy="-6" rx="13" ry="17" fill="#1f2d25"/><ellipse cx="40" cy="-6" rx="13" ry="17" fill="#1f2d25"/></g>
+        </g></g>
+        <use href="#parcel" transform="translate(260 352) scale(1.9 1.5)"/>
+        <g fill="#d8772f"><ellipse cx="212" cy="278" rx="26" ry="17"/><ellipse cx="308" cy="278" rx="26" ry="17"/></g>
       </svg>
       <div class="reveal">
-        <p class="eyebrow" data-t="why">Why we're doing this</p>
-        <h2 data-t="whyH">Every windowsill deserves a patch of green.</h2>
-        <p data-t="whyP">Indoor cats don't get to wander through the garden, so we're bringing a small piece of it to them. A patch of their very own, a little ritual for you, and one very pleased cat.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="grow" id="grow">
-    <div class="grow-sticky">
-      <div class="wrap grow-grid">
-        <div>
-          <p class="eyebrow" data-t="how">How it'll work</p>
-          <h2 data-t="howH">Three steps to one happy cat.</h2>
-          <ol class="steps" id="steps">
-            <li class="on" data-n="1"><h3 data-t="s1">Plant</h3><p data-t="s1p">Add the growing medium and scatter the seeds.</p></li>
-            <li data-n="2"><h3 data-t="s2">Water</h3><p data-t="s2p">Pop it somewhere sunny and watch the green come up.</p></li>
-            <li data-n="3"><h3 data-t="s3">Graze</h3><p data-t="s3p">Stand back and let your cat find their new favourite spot.</p></li>
-          </ol>
-        </div>
-        <svg viewBox="0 0 500 500" aria-hidden="true">
-          <circle cx="250" cy="250" r="232" fill="#fbf6ea"/>
-          <g clip-path="url(#aboveLid)"><g id="peek">
-            <g transform="translate(250 186) scale(.86)">
-              <use href="#face"/>
-              <g class="blink"><ellipse cx="-40" cy="-6" rx="13" ry="17" fill="#1f2d25"/><ellipse cx="40" cy="-6" rx="13" ry="17" fill="#1f2d25"/></g>
-            </g>
-          </g></g>
-          <g id="sprouts"></g>
-          <g id="rain" fill="#5f9fc0">
-            <path class="drop" d="M190 150C190 150 178 168 178 176A12 12 0 0 0 202 176C202 168 190 150 190 150Z"/>
-            <path class="drop b" d="M250 130C250 130 238 148 238 156A12 12 0 0 0 262 156C262 148 250 130 250 130Z"/>
-            <path class="drop c" d="M310 150C310 150 298 168 298 176A12 12 0 0 0 322 176C322 168 310 150 310 150Z"/>
-          </g>
-          <use href="#planter" transform="translate(250 328) scale(1.35)"/>
-        </svg>
+        <p class="eyebrow" data-t="why">Who we are</p>
+        <h2 data-t="whyH">A small company that sweats the small stuff.</h2>
+        <p data-t="whyP">We're based in Ontario and we'd rather offer a few good products than a warehouse of forgettable ones. And yes, the cat has to approve of the box.</p>
       </div>
     </div>
   </section>
@@ -420,12 +326,12 @@
     </svg>
   </div>
 
-  <section class="launch" id="launch">
+  <section class="launch" id="contact">
     <div class="wrap">
-      <h2 data-t="launchH">Be first in line.</h2>
-      <p data-t="launchP">We're a small Ontario company getting our first kits ready for 2027. Send us a note and we'll tell you the moment they're available.</p>
-      <a class="btn btn-main mail" data-t="notify" href="mailto:kyle@thecatkitcompany.com?subject=Tell%20me%20when%20the%20cat%20grass%20kit%20launches">Tell me when it launches</a>
-      <p class="small" data-t="small">Supplier or retailer? Reach Kyle at <a href="mailto:kyle@thecatkitcompany.com">kyle@thecatkitcompany.com</a>.</p>
+      <h2 data-t="launchH">Let's talk.</h2>
+      <p data-t="launchP">Are you a manufacturer or supplier with a product we should see? Or a customer with a question? Send us a note.</p>
+      <a class="btn btn-main mail" data-t="notify" href="mailto:kyle@thecatkitcompany.com?subject=Hello%20from%20your%20website">Get in touch</a>
+      <p class="small" data-t="small">Reach Kyle at <a href="mailto:kyle@thecatkitcompany.com">kyle@thecatkitcompany.com</a>.</p>
     </div>
   </section>
 
@@ -434,37 +340,32 @@
   <script>
     // French text for each data-t element. English stays in the page itself.
     const fr = {
-      nav: "Me prévenir",
-      tag: "Disponible en 2027",
-      h1: "Un peu de <em>nature</em> pour les chats d'intérieur.",
-      lead: "De l'herbe fraîche et bien verte, cultivée directement sur le rebord de votre fenêtre. Tout ce qu'il vous faut tient dans une seule boîte.",
-      notify: "Prévenez-moi du lancement",
-      boxBtn: "Que contient la boîte ?",
-      t1: "Herbe fraîche", t2: "Cultivée à la maison", t3: "Une seule boîte", t4: "Chats heureux", t5: "Un coin de nature",
-      kit: "Le kit",
-      kitH: "Tout ce qu'il faut. Rien à chercher.",
-      c1: "La jardinière",
-      c1p: "Conçue de A à Z pour se poser joliment sur un rebord de fenêtre, et faire son effet.",
-      c2: "Les graines",
-      c2p: "Déjà dosées et prêtes à semer, pour ne pas avoir à deviner la quantité.",
-      c3: "Le substrat",
-      c3p: "Inclus dans la boîte. Il suffit d'ajouter de l'eau et de laisser pousser l'herbe.",
-      why: "Pourquoi nous faisons cela",
-      whyH: "Chaque rebord de fenêtre mérite son coin de verdure.",
-      whyP: "Les chats d'intérieur ne peuvent pas se promener au jardin, alors nous leur en apportons un petit morceau. Un carré rien qu'à eux, un petit rituel pour vous, et un chat comblé.",
-      how: "Comment ça marchera",
-      howH: "Trois étapes pour un chat heureux.",
-      s1: "Planter", s1p: "Ajoutez le substrat et semez les graines.",
-      s2: "Arroser", s2p: "Placez le tout au soleil et regardez le vert apparaître.",
-      s3: "Brouter", s3p: "Reculez et laissez votre chat découvrir son nouveau coin préféré.",
-      launchH: "Soyez les premiers.",
-      launchP: "Nous sommes une petite entreprise de l'Ontario qui prépare ses premiers kits pour 2027. Écrivez-nous et nous vous préviendrons dès qu'ils seront disponibles.",
-      small: "Fournisseur ou détaillant ? Contactez Kyle à <a href=\"mailto:kyle@thecatkitcompany.com\">kyle@thecatkitcompany.com</a>."
+      nav: "Nous joindre",
+      tag: "Établis en Ontario, au Canada",
+      h1: "Des objets utiles, <em>bien choisis.</em>",
+      lead: "Nous sommes une petite entreprise canadienne qui déniche des produits pratiques du quotidien et les vend sur Amazon.ca.",
+      notify: "Écrivez-nous",
+      howBtn: "Notre façon de faire",
+      t1: "Choisis avec soin", t2: "Utiles au quotidien", t3: "Vendus sur Amazon.ca", t4: "Gérés en Ontario", t5: "Approuvés par le chat",
+      kit: "Notre façon de faire",
+      kitH: "Tout simplement, de l'étagère à votre porte.",
+      c1: "Dénicher",
+      c1p: "Nous cherchons des produits pratiques qui règlent un petit problème de tous les jours.",
+      c2: "Vérifier",
+      c2p: "Nous commandons des échantillons et les examinons avant de nous engager à les offrir.",
+      c3: "Livrer",
+      c3p: "Nos produits sont vendus sur Amazon.ca : commandes et retours fonctionnent comme vous en avez l'habitude.",
+      why: "Qui nous sommes",
+      whyH: "Une petite entreprise qui soigne les petits détails.",
+      whyP: "Nous sommes établis en Ontario et préférons offrir quelques bons produits plutôt qu'un entrepôt d'articles vite oubliés. Et oui, le chat doit approuver la boîte.",
+      launchH: "Parlons-nous.",
+      launchP: "Vous êtes fabricant ou fournisseur et avez un produit à nous montrer ? Ou un client avec une question ? Écrivez-nous.",
+      small: "Contactez Kyle à <a href=\"mailto:kyle@thecatkitcompany.com\">kyle@thecatkitcompany.com</a>."
     };
     const mailEn = document.querySelector(".mail").href;
-    const mailFr = "mailto:kyle@thecatkitcompany.com?subject=" + encodeURIComponent("Prévenez-moi du lancement du kit d'herbe à chat");
+    const mailFr = "mailto:kyle@thecatkitcompany.com?subject=" + encodeURIComponent("Bonjour, à partir de votre site web");
     const descEn = document.querySelector('meta[name="description"]').content;
-    const descFr = "Un kit d'herbe à chat pour les chats d'intérieur : jardinière, graines et substrat dans une seule boîte. Par The Cat Kit Company, en Ontario, disponible en 2027.";
+    const descFr = "The Cat Kit Company, une petite entreprise de l'Ontario qui vend des produits pratiques du quotidien sur Amazon.ca.";
 
     function setLang(lang) {
       document.documentElement.lang = lang;
@@ -514,11 +415,8 @@
     const rightTaller = x => .5 + .5 * x / 1440;
     const gap = x => Math.abs(x - 760) < 100 ? .42 : 1;
     plant("grassBack", { from: -20, to: 1460, step: 17, base: 800, min: 70, max: 140, lean: 34, width: 19, colours: ["#5d8a4e", "#7da267", "#94b37d"], size: rightTaller });
-    plant("grassMid", { from: -20, to: 1460, step: 15, base: 870, min: 90, max: 190, lean: 44, width: 22, colours: ["#2f5540", "#5d8a4e", "#7da267"], size: rightTaller });
-    plant("grassFront", { from: -20, to: 1460, step: 16, base: 905, min: 90, max: 200, lean: 54, width: 26, colours: ["#24402f", "#2f5540"], size: rightTaller });
-    plant("cardGrass", { from: 108, to: 244, step: 7, base: 116, min: 45, max: 105, lean: 26, width: 11 });
-    plant("sillGrass", { from: 322, to: 416, step: 7, base: 352, min: 40, max: 100, lean: 20, width: 10, colours: ["#5d8a4e", "#7da267", "#94b37d"] });
-    plant("sprouts", { from: 156, to: 338, step: 7, base: 330, min: 50, max: 105, lean: 30, width: 13 });
+    plant("grassMid", { from: -20, to: 1460, step: 15, base: 900, min: 45, max: 100, lean: 44, width: 22, colours: ["#2f5540", "#5d8a4e", "#7da267"], size: rightTaller });
+    plant("grassFront", { from: -20, to: 1460, step: 16, base: 910, min: 40, max: 90, lean: 54, width: 26, colours: ["#24402f", "#2f5540"], size: rightTaller });
     plant("meadowBack", { from: -10, to: 1215, step: 12, base: 210, min: 60, max: 130, lean: 26, width: 16, colours: ["#5d8a4e", "#7da267", "#94b37d"], size: gap });
     plant("meadowFront", { from: -10, to: 1215, step: 10, base: 212, min: 45, max: 120, lean: 28, width: 17, colours: ["#24402f", "#2f5540"], size: gap });
 
@@ -555,21 +453,6 @@
         settle = setTimeout(() => winds.forEach(w => { w.style.transform = ""; }), 140);
       }, { passive: true });
 
-      // Scrolling through this section grows the grass until the cat turns up.
-      const grow = $("grow");
-      const steps = [...$("steps").children];
-      const update = () => {
-        const box = grow.getBoundingClientRect();
-        const p = clamp(-box.top / (box.height - innerHeight));
-        const stage = p < .34 ? 0 : p < .67 ? 1 : 2;
-        steps.forEach((li, i) => li.classList.toggle("on", i === stage));
-        $("rain").classList.toggle("on", stage === 1);
-        $("sprouts").style.transform = `scaleY(${clamp((p - .3) / .4)})`;
-        $("peek").style.transform = `translateY(${255 * (1 - clamp((p - .72) / .2))}px)`;
-      };
-      addEventListener("scroll", update, { passive: true });
-      addEventListener("resize", update);
-      update();
     }
   </script>
 </body>
